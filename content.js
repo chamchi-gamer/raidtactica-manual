@@ -1,4 +1,4 @@
-// Guildcraft Field Manual
+// Raid Tactica Field Manual
 const L=(en,ko)=>({en,ko});
 const LANGUAGES={
  "en": "English",
@@ -140,8 +140,8 @@ const CHAPTERS=[
    "ko": "길드의 시대"
   },
   "desc": {
-   "en": "Charters, companions, strongholds and the work of rebuilding.",
-   "ko": "길드 헌장, 동료, 거점과 재건의 여정."
+   "en": "Charters, companions, recruitment and the preparations for survival.",
+   "ko": "길드 헌장, 동료, 영입과 생존을 위한 준비."
   }
  },
  {
@@ -191,8 +191,8 @@ const COVER={
   "ko": "영웅은 쓰러져도, 길드는 살아남는다."
  },
  "caption": {
-  "en": "PLATE I · UNDER THE CRIMSON SKY",
-  "ko": "도판 I · 붉은 하늘 아래"
+  "en": "PLATE I · TITLE SCREEN CONCEPT",
+  "ko": "도판 I · 타이틀 화면 컨셉"
  },
  "intro": {
   "en": "Not long ago, a traveller could cross the border of one kingdom and find a different coin, a different tongue and a different law on the other side. Now the roads are broken, the messengers do not return, and the names of cities are spoken with a question rather than a certainty. No map can tell us which gates still stand open.\nThose who remain gather beneath whatever banners they can raise. A knight without a lord, a craftsman without a forge and a wanderer without a road must learn to share one fire. These pages preserve what we know of the world that was, and what little we have learned of the dangers that lie ahead.",
@@ -224,14 +224,42 @@ const HISTORY=[
    "ko": "대재앙 이전"
   },
   {
-   "en": "The war of the three banners",
-   "ko": "세 깃발의 전쟁"
+   "en": "The War of the Western Gates",
+   "ko": "서부 관문의 전쟁"
   },
   {
-   "en": "Among the old wars, many accounts recall a campaign in which human, elven and dwarven hosts stood together against orc and goblin forces. Some chroniclers call it the War of Three Banners. Dwarven songs remember the warrior who held a bridge alone while his companions withdrew. Other peoples tell the story from the opposite bank. Neither the first cause nor the judgment of that war is agreed upon in all surviving accounts. Its scars remain in the old fortifications and in the grudges carried by those who now share a guild banner.",
-   "ko": "옛 전쟁의 기록 가운데 인간과 엘프, 드워프의 군세가 오크와 고블린의 세력에 맞서 함께 싸웠다는 이야기가 남아 있다. 일부 기록자는 이를 세 깃발의 전쟁이라 부른다. 드워프의 노래는 동료가 철수할 때 홀로 교량을 지켰던 전사를 기억한다. 강 건너편에는 또 다른 이야기가 전해진다. 전쟁의 발단과 그 옳고 그름에 대해서는 남은 기록들조차 일치하지 않는다. 오래된 요새와 오늘날 같은 길드 깃발 아래 모인 이들의 원한에는 여전히 그 전쟁의 흔적이 남아 있다."
+   "en": "The western lands could no longer feed the growing orc settlements. Orc forces sought land beyond the western gates and drew neighbouring goblin powers into the campaign. Human, elven and dwarven hosts united to defend their lands. Some chroniclers call this the War of Three Banners; accounts from the opposite bank tell a different story. The scars of that war still divide those who now share a guild banner.",
+   "ko": "오크가 살아온 서부의 척박한 땅은 늘어나는 인구를 더 이상 감당하지 못했다. 오크 세력은 새로운 영토를 찾아 관문 너머로 진출했고, 이웃 고블린 세력은 반강제로 전쟁에 동참했다. 인간과 엘프, 드워프의 대표 군세가 그에 맞서 연합했다. 일부 기록자는 이를 세 깃발의 전쟁이라 부르지만 강 건너편에는 다른 기억이 남아 있다. 그 상처는 오늘날 같은 길드 깃발 아래 모인 이들 사이에도 남아 있다."
   }
  ],
+ [
+  {
+    "en": "Before the Catastrophe",
+    "ko": "대재앙 이전"
+  },
+  {
+    "en": "The War of the Mad King",
+    "ko": "미친 왕의 전쟁"
+  },
+  {
+    "en": "When an elven king descended into madness, his purges and sudden attacks tore apart bonds that had endured for generations. Elven rebels found allies among humans, dwarves and orcs; together they brought the war to an end. The tale reminds later generations that no bloodline is free from tyranny, and no old enemy is incapable of courage.",
+    "ko": "엘프 왕이 광기에 빠져 숙청과 기습 공격을 일삼으면서 여러 세대에 걸친 관계가 산산이 부서졌다. 엘프 반란군은 인간, 드워프, 오크의 도움을 받아 전쟁을 종결했다. 후대의 기록은 어느 혈통도 폭정에서 자유롭지 않으며 오래된 적도 용맹한 동료가 될 수 있음을 전한다."
+  }
+],
+ [
+  {
+    "en": "Before the Catastrophe",
+    "ko": "대재앙 이전"
+  },
+  {
+    "en": "The Ashen Devastation",
+    "ko": "잿빛 황폐화"
+  },
+  {
+    "en": "The Unbound had gathered into communities of their own long before the present disaster. Disputes over land and hatred of the risen led to the calamity remembered as the Ashen Devastation. Its scars belong to an older age; they are not the first signs of the Catastrophe now unfolding.",
+    "ko": "언바운드는 오늘의 재앙이 닥치기 훨씬 전부터 스스로 공동체를 이루었다. 영토를 둘러싼 다툼과 돌아온 자들에 대한 혐오가 잿빛 황폐화라 기억되는 비극으로 이어졌다. 그 상흔은 오래된 시대의 것이며, 지금 진행 중인 대재앙과 혼동해서는 안 된다."
+  }
+],
  [
   {
    "en": "The recent past",
@@ -274,42 +302,48 @@ const GUILD={
  },
  "buildings": [
   [
-   "Guild Hall",
-   "길드 회관",
-   "Recruitment, administration and expansion.",
-   "모집과 운영, 거점 확장."
+    "Barracks",
+    "병영",
+    "Expand the guild roster and reserve supplies.",
+    "길드원 정원과 원정 보급 비축을 확대한다."
   ],
   [
-   "Tavern",
-   "선술집",
-   "New companions, rumors and morale.",
-   "새로운 동료와 소문, 사기 관리."
+    "Tavern",
+    "선술집",
+    "Recruit new companions and seek equipment through trade.",
+    "새로운 동료를 영입하고 교역으로 장비를 마련한다."
   ],
   [
-   "Forge",
-   "대장간",
-   "Equipment crafting and upgrades.",
-   "장비 제작 및 강화."
+    "Training Grounds",
+    "훈련장",
+    "Strengthen heroes and prepare them for the next battle.",
+    "영웅을 훈련하고 다음 전투를 준비한다."
   ],
   [
-   "Training Grounds",
-   "훈련소",
-   "Practice and character development.",
-   "훈련과 캐릭터 성장."
+    "Infirmary",
+    "치료소",
+    "Help exhausted companions recover between expeditions.",
+    "귀환한 동료의 컨디션 회복을 돕는다."
   ],
   [
-   "Infirmary",
-   "치유소",
-   "Treatment and recovery.",
-   "치료와 회복."
+    "Forge",
+    "대장간",
+    "Salvage and reforge equipment.",
+    "장비를 분해하고 재주조한다."
   ],
   [
-   "Archive & Workshop",
-   "기록관과 공방",
-   "Knowledge, research and construction.",
-   "지식과 연구, 건설."
+    "Arcane Library",
+    "비전 도서관",
+    "Study spells and prepare magical support.",
+    "마법을 연구하고 원정 준비 효과를 마련한다."
+  ],
+  [
+    "Alchemy Workshop",
+    "연금술 공방",
+    "Prepare remedies and turn materials into supplies.",
+    "약제와 재료를 활용하여 보급품을 준비한다."
   ]
- ],
+],
  "relationships": {
   "en": "Old banners are not so easily forgotten. An Arden veteran may still remember the battles against the Grey March; a warrior of the March may remember a different injury. Sharing a watch or surviving the same battle can change the way two companions regard one another, though a new charter alone cannot erase their histories.",
   "ko": "옛 깃발은 그리 쉽게 잊히지 않는다. 아르덴의 참전 용사는 회색황야와 벌인 전투를 기억할 것이며 회색황야의 전사는 또 다른 상처를 기억할 수 있다. 함께 불침번을 서고 같은 전투에서 살아남는 경험은 서로를 바라보는 시선을 바꿀 수 있지만, 새로운 헌장 한 장으로 그들의 역사가 지워지지는 않는다."
@@ -317,8 +351,8 @@ const GUILD={
 };
 const EXP={
  "intro": {
-  "en": "Beyond the camp lie roads no longer watched, abandoned stores and places where survivors may still wait for help. Send a company of up to ten adventurers, choose their route and weigh the danger against what may be recovered. When the guild has cleared the required expeditions, it can attempt a raid, a succession of formidable boss battles. Victory opens the next chapter of the campaign. A defeated company returns to the guild base; recovered resources can help rebuild and prepare another expedition.",
-  "ko": "야영지 너머에는 더 이상 경비가 없는 도로와 방치된 보급소, 아직 구조를 기다리는 이들이 있을지도 모르는 장소가 있다. 최대 열 명의 모험가를 파견하여 경로를 고르고 위험과 회수할 수 있는 물자의 가치를 저울질하라. 필요한 던전을 클리어하면 강적들과 연달아 맞서는 레이드에 도전할 수 있다. 승리는 다음 여정을 열어 주며, 패배한 원정대는 길드 거점으로 돌아온다. 회수한 자원은 거점을 재건하고 다음 원정을 준비하는 데 쓰인다."
+  "en": "Beyond the camp lie roads no longer watched, abandoned stores and places where survivors may still wait for help. Send up to five active heroes into a dungeon, choose their route and weigh the danger against what may be recovered. Clear all four distinct dungeons in a chapter to earn the right to attempt its fixed sequence of raid bosses with up to ten heroes, arranged in two parties. Return to the guild hall after the expedition; a complete expedition cycle advances one turn.",
+  "ko": "야영지 너머에는 더 이상 경비가 없는 도로와 방치된 보급소, 아직 구조를 기다리는 이들이 있을지도 모르는 장소가 있다. 던전에는 최대 다섯 명의 전투 영웅을 파견해 경로와 위험을 선택한다. 한 챕터의 서로 다른 던전 네 곳을 모두 클리어하면 최대 열 명을 두 파티로 편성해 정해진 순서의 레이드 보스전에 도전할 자격을 얻는다. 원정을 마치면 길드로 귀환하며, 전체 원정 사이클마다 한 턴이 흐른다."
  },
  "steps": [
   [
@@ -350,22 +384,22 @@ const EXP={
 };
 const ART=[
  [
-  "raid.webp",
+  "title-screen.png",
   {
-   "en": "Under the Crimson Sky",
-   "ko": "붉은 하늘 아래"
+   "en": "Title Screen Concept",
+   "ko": "타이틀 화면 컨셉"
   },
   {
-   "en": "Early key art · a company faces an otherworldly adversary.",
-   "ko": "초기 키아트 · 이계의 적과 맞서는 모험가들."
+   "en": "Title screen concept · a company stands against the Catastrophe.",
+   "ko": "타이틀 화면 컨셉 · 대재앙에 맞서는 원정대."
   },
   true
  ],
  [
-  "header-logo.webp",
+  "logo-en.png",
   {
-   "en": "Blood & Banners",
-   "ko": "블러드 앤 배너스"
+   "en": "Raid Tactica",
+   "ko": "레이드 택티카"
   },
   {
    "en": "Official title emblem.",
@@ -568,8 +602,8 @@ const LAST_BEACON={
   "ko": "권장 원정대"
  },
  "party": {
-  "en": "A balanced company of five is a good starting point; up to ten adventurers can embark. A tank, three damage dealers and a healer are one possible formation.",
-  "ko": "균형 잡힌 5인 원정대가 출발점으로 적합하며 최대 10명까지 출정할 수 있다. 탱커 1명, 딜러 3명, 힐러 1명은 편성 예시이다."
+  "en": "Up to five heroes may take the field in a dungeon battle. A tank, three damage dealers and a healer are one possible formation.",
+  "ko": "던전의 실제 전투에는 최대 5명의 영웅이 참가한다. 탱커 1명, 딜러 3명, 힐러 1명은 편성 예시이다."
  },
  "fieldTitle": {
   "en": "Three acts of the journey",
@@ -632,8 +666,8 @@ const LAST_BEACON={
   "ko": "원정의 전리품"
  },
  "rewards": {
-  "en": "Recover weapons, armor and trinkets of Common and Uncommon quality to help the guild survive the next expedition.",
-  "ko": "일반(흰색) 및 고급(녹색) 등급의 무기와 방어구, 장신구를 회수해 다음 원정에 대비하라."
+  "en": "Recover weapons, armor and trinkets of Uncommon (green) quality to help the guild survive the next expedition.",
+  "ko": "고급(녹색) 등급의 무기와 방어구, 장신구를 회수해 다음 원정에 대비하라."
  },
  "closing": {
   "en": "The light still burns in the north.",

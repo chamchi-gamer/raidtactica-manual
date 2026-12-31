@@ -1,4 +1,4 @@
-// Guildcraft Field Manual
+// Raid Tactica Field Manual
 const PUBLIC_RACES={
  "orc": {
   "combat": {
@@ -162,13 +162,13 @@ const PUBLIC_CLASSES={
       }
     ]
   },
-  "hunter": {
+  "ranger": {
     "lore": {
-      "en": "A hunter reads a broken twig as a scholar reads a page. Royal scouts, forest wardens, bounty hunters, beast tamers and wilderness guides have long practiced these arts. Now they guide companies along roads where the old watchposts have fallen silent.",
+      "en": "A ranger reads a broken twig as a scholar reads a page. Royal scouts, forest wardens, bounty hunters, beast tamers and wilderness guides have long practiced these arts. Now they guide companies along roads where the old watchposts have fallen silent.",
       "ko": "사냥꾼은 학자가 책장을 읽듯 부러진 나뭇가지와 진흙의 흔적을 읽는다. 왕국 정찰병과 숲의 수호자, 현상금 사냥꾼, 야수 조련사와 황야의 길잡이가 이 기예를 전해 왔다. 이제 그들은 옛 초소가 침묵한 길에서 원정대를 이끈다."
     },
     "passive": {
-      "en": "Hunter’s Mark",
+      "en": "Ranger’s Mark",
       "ko": "사냥꾼의 표식"
     },
     "desc": {

@@ -1,4 +1,4 @@
-// Guildcraft Field Manual
+// Raid Tactica Field Manual
 const FACTION_CODEX=[
  {
   "key": "arden",
@@ -12,12 +12,12 @@ const FACTION_CODEX=[
    "ko": "왕관과 명예를 위하여."
   },
   "history": {
-   "en": "The roads of the central lands once bore Arden’s crowned lion above fortified gates. Its knights swore loyalty to the crown, and its heavy cavalry gave the kingdom strength in war. Trade and military ties bound it to Kar’Dun, while its expanding frontier met resistance in the Grey March.",
-   "ko": "중부의 길에서는 한때 요새의 성문 위에 아르덴의 왕관 쓴 사자를 볼 수 있었다. 기사들은 왕관에 충성을 맹세했고 중장기병은 왕국의 군사적 힘이 되었다. 교역과 군사적 인연은 카르둔과 이어졌으나 팽창하는 변경은 회색황야의 저항과 마주했다."
+   "en": "The roads of the Crownlands are marked by Arden’s crimson banners, bearing four golden towers, a sword and a beacon. Its knights swore loyalty to the crown, and its heavy cavalry gave the kingdom strength in war. Trade and military ties bound it to Kar’Dun, while its expanding frontier met resistance in the Grey March.",
+   "ko": "왕관령의 길과 성문에는 네 개의 황금 성탑, 검과 봉화가 새겨진 아르덴의 진홍색 군기가 걸려 있다. 기사들은 왕관에 충성을 맹세했고 중장기병은 왕국의 군사적 힘이 되었다. 교역과 군사적 인연은 카르둔과 이어졌으나 팽창하는 변경은 회색황야의 저항과 마주했다."
   },
   "present": {
-   "en": "Communications with the royal court are failing. Some knights still proclaim their loyalty; the crown’s fate is unknown.",
-   "ko": "왕실과의 연락이 끊기고 있다. 일부 기사는 충성을 맹세하고 있으나 왕실의 행방은 확인되지 않았다."
+   "en": "The kingdom’s army holds fortified lines, shelters refugees and coordinates cavalry, engineers and artillery. Even as the Catastrophe spreads, its remaining forces stand beneath the royal banner.",
+   "ko": "왕국군은 방어선을 유지하며 피난민을 보호하고, 기병·공병·포병을 운용한다. 대재앙이 번지는 와중에도 남은 군세는 왕국의 깃발 아래 싸운다."
   },
   "organization": {
    "en": "Feudal monarchy",
@@ -38,14 +38,14 @@ const FACTION_CODEX=[
    "priest"
   ],
   "emblem": {
-   "en": "crowned lion",
-   "ko": "왕관을 쓴 황금 사자"
+   "en": "Four golden towers, sword and beacon",
+   "ko": "네 개의 황금 성탑, 검과 봉화"
   },
   "palette": [
    "#722f29",
    "#C4A365"
   ],
-  "image": "assets/icons/factions/arden.webp",
+  "image": "assets/expeditions/arden-banner.png",
   "background": {
    "name": {
     "en": "Royal Discipline",
@@ -148,7 +148,7 @@ const FACTION_CODEX=[
   "classes": [
    "mage",
    "druid",
-   "hunter"
+   "ranger"
   ],
   "emblem": {
    "en": "crescent, leaf and star",
@@ -206,7 +206,7 @@ const FACTION_CODEX=[
   "classes": [
    "warrior",
    "shaman",
-   "hunter"
+   "ranger"
   ],
   "emblem": {
    "en": "boar and crossed spears",
@@ -431,7 +431,7 @@ const FACTION_CODEX=[
    "ko": "생명은 폐허에 빼앗긴 것을 되찾으리라."
   },
   "history": {
-   "en": "The sign of a sprouting tree is carried by druids, hunters and shamans drawn together by the suffering of the wild lands. Where others seek shelter behind walls, the Circle turns its attention to the forests and waters upon which those shelters depend.",
+   "en": "The sign of a sprouting tree is carried by druids, rangers and shamans drawn together by the suffering of the wild lands. Where others seek shelter behind walls, the Circle turns its attention to the forests and waters upon which those shelters depend.",
    "ko": "새순이 돋는 나무의 문장은 황폐해진 야생을 염려하며 모인 드루이드와 사냥꾼, 주술사가 지닌다. 다른 이들이 성벽 뒤의 안식을 구할 때 결사는 그 안식을 떠받치는 숲과 물길로 눈을 돌린다."
   },
   "present": {
@@ -460,7 +460,7 @@ const FACTION_CODEX=[
   ],
   "classes": [
    "druid",
-   "hunter",
+   "ranger",
    "shaman"
   ],
   "emblem": {
@@ -645,7 +645,7 @@ const FACTION_CODEX=[
    "unbound"
   ],
   "classes": [
-   "hunter",
+   "ranger",
    "rogue",
    "bard"
   ],
@@ -783,41 +783,37 @@ const FACTION_CODEX=[
   }
  },
  {
-  "key": "hollow-host",
+  "key": "catastrophe",
   "category": "fallen_powers",
   "name": {
-   "en": "The Hollow Host",
-   "ko": "공허의 군세"
+   "en": "The Catastrophe",
+   "ko": "대재앙"
   },
   "motto": null,
   "history": {
-   "en": "Scattered reports name a host of strange creatures and beings changed beyond recognition. Travellers do not agree on what they witnessed, and no surviving account establishes a master of the host. The name is a warning rather than an explanation.",
-   "ko": "흩어진 보고에는 기이한 괴물과 원래 모습을 알아보기 어려울 만큼 변한 존재들이 등장한다. 여행자들의 목격담은 일치하지 않으며 그 군세를 거느린 주인을 밝혀낸 기록도 없다. 공허의 군세라는 이름은 해답이라기보다 경고에 가깝다."
-  },
+  "en": "The name given to the strange forces now breaking across the Crownlands. Travellers speak of feral creatures, living siege forms and other things they cannot explain. Reports remain fragmentary.",
+  "ko": "왕관령을 휩쓸고 있는 기이한 세력은 대재앙이라 불린다. 여행자들의 증언에는 야성적인 괴물과 공성에 특화된 존재, 설명하기 어려운 기이한 현상이 등장한다. 남아 있는 보고는 여전히 단편적이다."
+},
   "present": {
-   "en": "Reports are fragmentary; no master or cause has been established.",
-   "ko": "보고는 단편적이며 배후와 원인은 확인되지 않았다."
-  },
+  "en": "Its threat continues to grow; neither its true nature nor the extent of its power is known to the guilds.",
+  "ko": "위협은 계속 커지고 있으나 길드에 그 정체와 힘의 범위는 알려지지 않았다."
+},
   "organization": {
-   "en": "Supernatural host",
-   "ko": "초자연적 군세"
-  },
+  "en": "Unidentified hostile force",
+  "ko": "정체불명의 적대 세력"
+},
   "values": {
-   "en": "Subjugation",
-   "ko": "종속"
-  },
+  "en": "Unknown",
+  "ko": "불명"
+},
   "races": [],
   "classes": [],
   "emblem": {
-   "en": "empty crown and black eye",
-   "ko": "텅 빈 왕관과 검은 눈"
-  },
-  "palette": [
-   "#27262B",
-   "#77707E",
-   "#8F729C"
-  ],
-  "image": "assets/icons/factions/hollow-host.svg",
+  "en": "No reliable heraldry recorded",
+  "ko": "확인된 문장 없음"
+},
+  "palette": [],
+  "image": null,
   "background": null
  },
  {
@@ -933,7 +929,41 @@ const FACTION_CODEX=[
   ],
   "image": "assets/icons/factions/blighted-brood.svg",
   "background": null
- }
+ },
+ {
+  "key": "council-of-nine",
+  "category": "fallen_powers",
+  "name": {
+    "en": "Council of Nine",
+    "ko": "카운슬 오브 나인"
+  },
+  "motto": null,
+  "history": {
+    "en": "The name appears only in whispered accounts of a small, elusive order. Its members, intentions and true reach are not reliably recorded.",
+    "ko": "소수의 정체불명 조직에 관한 은밀한 이야기 속에 그 이름이 나타난다. 구성원과 목적, 영향력에 대한 믿을 만한 기록은 남아 있지 않다."
+  },
+  "present": {
+    "en": "Little is known. Not all dangers on the roads belong to the Catastrophe.",
+    "ko": "알려진 것은 많지 않다. 길을 위협하는 모든 존재가 대재앙에 속하는 것은 아니다."
+  },
+  "organization": {
+    "en": "Small independent order",
+    "ko": "소수의 독립 조직"
+  },
+  "values": {
+    "en": "Unknown",
+    "ko": "불명"
+  },
+  "races": [],
+  "classes": [],
+  "emblem": {
+    "en": "No reliable heraldry recorded",
+    "ko": "확인된 문장 없음"
+  },
+  "palette": [],
+  "image": null,
+  "background": null
+}
 ];
 const FACTION_RELATIONS=[
  {

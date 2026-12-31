@@ -1,4 +1,4 @@
-// Guildcraft Field Manual
+// Raid Tactica Field Manual
 const RACE_CODEX={
  "human": [
   "Human",
@@ -76,7 +76,7 @@ const RACE_CODEX={
    "ko": "오래된 노래들은 세계의 첫 새벽에 엘프가 있었다고 전한다. 그러나 그 시작의 진실을 아는 노래가 있는지는 별개의 문제다. 엘프는 늙지 않으며 노화로 죽지 않는다. 그럼에도 최초의 길을 걸었던 이들은 거의 남아 있지 않다. 남은 이들 중에는 세상을 등진 자도, 너무 먼 기억이 서로 뒤엉켜 사건의 순서조차 가늠하지 못하는 자도 있다. 오늘날 길 위에서 만나는 엘프는 대개 젊은 세대에 속한다."
   },
   {
-   "en": "Elven traditions cherish the arts of magic and a close knowledge of the living world. The grace of their movements is spoken of by hunters and travellers alike. Their songs preserve what written histories and even undying memories may lose.",
+   "en": "Elven traditions cherish the arts of magic and a close knowledge of the living world. The grace of their movements is spoken of by rangers and travellers alike. Their songs preserve what written histories and even undying memories may lose.",
    "ko": "엘프의 전통은 마법의 기예와 살아 있는 자연에 대한 깊은 이해를 소중히 여긴다. 그들의 유연하고 민첩한 움직임은 사냥꾼과 여행자의 이야기에도 자주 등장한다. 엘프의 노래에는 문헌과 불로의 기억마저 잃어버린 옛 이야기가 남아 있다."
   },
   {
@@ -201,7 +201,7 @@ const RACE_CODEX={
    "ko": "옛 세계의 여러 부족 가운데 오크는 강한 힘과 꺾이지 않는 용기로 이름을 알렸다. 전사는 고향과 선조의 땅을 지켰고 주술사는 산 자와 정령 사이의 유대를 이어 왔다. 부족의 맹세는 먼 곳의 군주가 내린 명령보다 무겁게 여겨지기도 했다. 옛 전쟁의 이야기는 부족마다 다르게 전해진다."
   },
   {
-   "en": "Warriors and shamans hold honoured places in many clans; hunters and scouts are no less necessary to a people that must defend and sustain its home. The darker magical arts are accepted by some clans and distrusted by others.",
+   "en": "Warriors and shamans hold honoured places in many clans; rangers and scouts are no less necessary to a people that must defend and sustain its home. The darker magical arts are accepted by some clans and distrusted by others.",
    "ko": "많은 부족에서 전사와 주술사는 존중받는 존재다. 고향을 지키고 삶을 이어가려면 사냥꾼과 척후병의 역할 또한 중요하다. 어두운 마법의 기예를 받아들이는 부족도 있고 경계하는 부족도 있다."
   },
   {
@@ -288,7 +288,7 @@ const RACE_CODEX={
    "ko": "남부의 하천 유역과 습지에는 파충류의 모습을 지닌 종족이 지키는 석조 성소가 있다. 여행자들은 외부인이 용도를 알기 어려운 고대 구조물에 대해 기록했다. 리자드폭의 전통은 그러한 장소를 지키고 공동체를 보호하는 일을 중요하게 여긴다."
   },
   {
-   "en": "The warrior’s discipline, the hunter’s knowledge of the wetlands and the monk’s training belong to a culture in which endurance and old obligations matter. Their shamans and druids draw upon a close familiarity with the natural world.",
+   "en": "The warrior’s discipline, the ranger’s knowledge of the wetlands and the monk’s training belong to a culture in which endurance and old obligations matter. Their shamans and druids draw upon a close familiarity with the natural world.",
    "ko": "전사의 규율, 사냥꾼의 습지 지식, 수도사의 수련은 인내와 오래된 의무를 중히 여기는 문화에 뿌리를 둔다. 주술사와 드루이드는 자연에 대한 깊은 이해를 바탕으로 기예를 이어간다."
   },
   {
@@ -311,7 +311,7 @@ const CLASS_MATRIX={
   "allowed": [
    "warrior",
    "paladin",
-   "hunter",
+   "ranger",
    "rogue",
    "mage",
    "priest",
@@ -329,7 +329,7 @@ const CLASS_MATRIX={
   "allowed": [
    "warrior",
    "paladin",
-   "hunter",
+   "ranger",
    "priest",
    "artificer"
   ],
@@ -343,14 +343,14 @@ const CLASS_MATRIX={
  "elf": {
   "allowed": [
    "warrior",
-   "hunter",
+   "ranger",
    "rogue",
    "mage",
    "druid",
    "bard"
   ],
   "typical": [
-   "hunter",
+   "ranger",
    "mage",
    "druid"
   ]
@@ -358,7 +358,7 @@ const CLASS_MATRIX={
  "orc": {
   "allowed": [
    "warrior",
-   "hunter",
+   "ranger",
    "rogue",
    "shaman",
    "warlock"
@@ -370,7 +370,7 @@ const CLASS_MATRIX={
  },
  "furkin": {
   "allowed": [
-   "hunter",
+   "ranger",
    "rogue",
    "priest",
    "bard",
@@ -396,7 +396,7 @@ const CLASS_MATRIX={
  "goblin": {
   "allowed": [
    "warrior",
-   "hunter",
+   "ranger",
    "rogue",
    "warlock",
    "artificer"
@@ -409,7 +409,7 @@ const CLASS_MATRIX={
  "troll": {
   "allowed": [
    "warrior",
-   "hunter",
+   "ranger",
    "rogue",
    "shaman",
    "druid",
@@ -423,14 +423,14 @@ const CLASS_MATRIX={
  "lizardfolk": {
   "allowed": [
    "warrior",
-   "hunter",
+   "ranger",
    "shaman",
    "druid",
    "monk"
   ],
   "typical": [
    "warrior",
-   "hunter",
+   "ranger",
    "monk"
   ]
  },
